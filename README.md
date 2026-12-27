@@ -34,7 +34,7 @@ A production-style project and task management app: a **Java 21 / Spring Boot** 
 
 | Project | What it is | My role | Stack |
 | --- | --- | --- | --- |
-| 🚦 [Traffic Incident Decision Support](https://github.com/hoanghuyho2k/COS80029-Project) | Operator-in-the-loop platform combining traffic simulation, multi-objective optimisation and LLM decision support | Backend / Integration Lead: runtime status and debug APIs, pause/resume control, cross-component debugging | Python, Flask, NSGA-II, SUMO |
+| 🚦 [Traffic Incident Decision Support](https://github.com/hoanghuyho2k/traffic-incident-decision-support) *(case study)* | Operator-in-the-loop platform combining traffic simulation, multi-objective optimisation and LLM decision support | Backend / Integration Lead: runtime status and debug APIs, pause/resume control, cross-component debugging | Python, Flask, NSGA-II, SUMO |
 | 🩺 [SACA: Adaptive Clinical Assistant](https://github.com/hoanghuyho2k/saca-project) | Multilingual (English and Kriol) triage prototype for remote communities | Backend Developer: FastAPI endpoints for a Flutter client, request validation, CORS fixes | Python, FastAPI, ML/NLP |
 | 🛡️ [Sentinel](https://github.com/hoanghuyho2k/sentinel) | Release governance dashboard that scores commit risk and recommends release freezes | Full-stack contributor | FastAPI, React, Docker |
 
