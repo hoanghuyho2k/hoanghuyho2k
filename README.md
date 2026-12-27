@@ -1,76 +1,47 @@
 # Hi, I'm Huy Ho 👋
 
-## Graduate Backend Software Engineer
+### Backend Software Engineer · Melbourne, Australia
 
-Melbourne-based software engineer completing a **Master of Information Technology (Software Development)** at Swinburne University in 2026.
+**Master of Information Technology (Software Development)** graduate from Swinburne University, with commercial backend experience at **Focus Bear**. I build reliable APIs and the parts around them: data models, authentication, background jobs, automated tests and deployment.
 
-I have commercial backend experience from **Focus Bear**, where I contributed to production services using **TypeScript, NestJS, PostgreSQL, Redis, BullMQ and AWS**. I focus on backend APIs, data persistence, asynchronous systems, testing, debugging and cloud-ready software.
+📫 [hohoanghuy2k@gmail.com](mailto:hohoanghuy2k@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/huyho27) · 🟢 Open to graduate and junior backend / software engineering roles
 
-### Core technologies
+---
 
-**Languages:** TypeScript · JavaScript · Java · Python · SQL  
-**Backend:** Spring Boot · Node.js · NestJS · FastAPI · Flask · REST APIs  
-**Data:** PostgreSQL · Redis · MySQL · MongoDB · JPA/Hibernate · Flyway  
-**Cloud & DevOps:** AWS · Docker · Linux · Git · CI/CD · CloudWatch  
-**Engineering:** Automated testing · Spring Security/JWT · Debugging · Observability · Code review · Agile
+## ⭐ Featured project: TaskFlow
 
-## Experience
+**[Live demo](https://taskflow-8ryh.onrender.com)** · **[Source](https://github.com/hoanghuyho2k/TaskFlow)** · **[API docs](https://taskflow-8ryh.onrender.com/swagger-ui/index.html)**
 
-### Backend Developer Intern — Focus Bear
-**Mar 2026 – Jun 2026**
+A production-style project and task management app: a **Java 21 / Spring Boot** REST API with **PostgreSQL** and a responsive web UI, deployed with Docker on Render + Neon.
 
-- Contributed to production TypeScript/NestJS backend services.
-- Refactored onboarding work into idempotent BullMQ background jobs and added automated tests.
-- Implemented join-code business logic covering active, expired, depleted and deactivated states with automated tests.
-- Investigated API latency using instrumentation, AWS CloudWatch and Sentry.
-- Worked with Auth0, Stripe and RevenueCat integrations in an existing production codebase.
+- **Security:** JWT access tokens and **rotating refresh tokens with reuse detection**, bcrypt hashing, per-user data isolation, and **rate limiting** on auth endpoints
+- **Correctness under concurrency:** **optimistic locking** (409 on stale writes) and row-locked token rotation, each proven by a concurrent integration test
+- **Data:** Flyway-versioned schema validated by Hibernate at startup, plus database-level constraints
+- **Quality:** 119 automated tests against real PostgreSQL via **Testcontainers**, and GitHub Actions CI building a non-root Docker image
 
-## Flagship project
+> The free demo server sleeps when idle, so the first request can take up to a minute.
 
-### 🚀 TaskFlow — Production-Style Project Management Backend
+## 💼 Experience
 
-A **Java 21 / Spring Boot** backend built to demonstrate production-oriented API engineering rather than tutorial CRUD.
+**Backend Developer Intern, Focus Bear** · *Mar 2026 – Jun 2026* · TypeScript, NestJS, PostgreSQL, Redis, BullMQ, AWS
 
-Current implementation includes:
-- Layered REST APIs for Projects and Tasks with DTO validation, pagination and filtering.
-- **Spring Security + JWT** registration/login with bcrypt password hashing and protected endpoints.
-- **PostgreSQL + Spring Data JPA/Hibernate** persistence with transactional service boundaries.
-- **Flyway** versioned schema migrations with Hibernate schema validation.
-- Docker Compose local PostgreSQL, OpenAPI/Swagger documentation and Actuator health.
-- A substantial automated test suite covering persistence, API behaviour, validation and authentication.
+- Refactored Auth0 onboarding into **idempotent BullMQ background jobs** with automated tests
+- Implemented join-code business logic across 4 states (active, expired, depleted, deactivated) with edge-case tests
+- Investigated API latency with **CloudWatch and Sentry**, tracing slow requests to Auth0 cache misses (~1.3–1.6 s vs ~0.2–0.3 s cached)
+- Integrated and troubleshot **Auth0, Stripe and RevenueCat** across authentication, billing and user-sync flows
 
-Current roadmap: project ownership/membership authorization, Testcontainers/CI, then Redis caching, Kafka domain events and cloud deployment.
+## 🧩 Other projects
 
-[View TaskFlow](https://github.com/hoanghuyho2k/TaskFlow)
+| Project | What it is | My role | Stack |
+| --- | --- | --- | --- |
+| 🚦 [Traffic Incident Decision Support](https://github.com/hoanghuyho2k/COS80029-Project) | Operator-in-the-loop platform combining traffic simulation, multi-objective optimisation and LLM decision support | Backend / Integration Lead: runtime status and debug APIs, pause/resume control, cross-component debugging | Python, Flask, NSGA-II, SUMO |
+| 🩺 [SACA: Adaptive Clinical Assistant](https://github.com/hoanghuyho2k/saca-project) | Multilingual (English and Kriol) triage prototype for remote communities | Backend Developer: FastAPI endpoints for a Flutter client, request validation, CORS fixes | Python, FastAPI, ML/NLP |
+| 🛡️ [Sentinel](https://github.com/hoanghuyho2k/sentinel) | Release governance dashboard that scores commit risk and recommends release freezes | Full-stack contributor | FastAPI, React, Docker |
 
-## Other selected projects
+## 🛠️ Tech
 
-### 🚦 AI-Powered Traffic Incident Decision Support
-**Role: Backend / Integration Lead**
-
-Operator-in-the-loop decision-support platform combining **Flask, NSGA-II optimisation, SUMO simulation and LLM-assisted decision support**. My contributions include runtime status/debug APIs, pause/resume optimisation control, results integration and cross-component debugging.
-
-[View repository](https://github.com/hoanghuyho2k/COS80029-Project)
-
-### 🩺 SACA — Adaptive Clinical Assistant
-**Role: Backend Developer**
-
-Multilingual clinical-assessment prototype using **FastAPI, Python, Flutter and machine learning**. Backend work includes symptom assessment APIs, feature processing, emergency-rule handling and client integration.
-
-[View repository](https://github.com/hoanghuyho2k/SACA)
-
-### 🛡️ Sentinel — Release Governance Platform
-
-Full-stack engineering prototype using **FastAPI, React and Docker** to analyse software-change data and support release-governance decisions.
-
-[View repository](https://github.com/hoanghuyho2k/sentinel)
-
-## Currently improving
-
-I am deepening **Java / Spring Boot** engineering through TaskFlow, with the next focus on authorization, isolated integration testing, CI/CD, event-driven architecture and AWS deployment.
-
-## Connect
-
-- Portfolio: [huyhowork.online](https://huyhowork.online)
-- LinkedIn: [linkedin.com/in/huyho27](https://www.linkedin.com/in/huyho27)
-- GitHub: [github.com/hoanghuyho2k](https://github.com/hoanghuyho2k)
+**Languages:** Java · TypeScript · JavaScript · Python · SQL<br>
+**Backend:** Spring Boot · Spring Security · NestJS · Node.js · FastAPI · Flask<br>
+**Data:** PostgreSQL · Redis · BullMQ · JPA/Hibernate · Flyway · MySQL<br>
+**Cloud & DevOps:** Docker · GitHub Actions · AWS (EC2, S3, CloudWatch) · Render · Linux<br>
+**Testing:** JUnit 5 · MockMvc · Testcontainers · automated integration testing
