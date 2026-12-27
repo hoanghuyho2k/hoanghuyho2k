@@ -1,10 +1,10 @@
 # Hi, I'm Huy Ho 👋
 
-### Backend Software Engineer · Melbourne, Australia
+### Software Developer · Melbourne, Australia
 
 **Master of Information Technology (Software Development)** graduate from Swinburne University, with commercial backend experience at **Focus Bear**. I build reliable APIs and the parts around them: data models, authentication, background jobs, automated tests and deployment.
 
-📫 [hohoanghuy2k@gmail.com](mailto:hohoanghuy2k@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/huyho27) · 🟢 Open to graduate and junior backend / software engineering roles
+📫 [hohoanghuy2k@gmail.com](mailto:hohoanghuy2k@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/huyho27) · 🟢 Open to graduate and junior backend / software developer roles
 
 ---
 
